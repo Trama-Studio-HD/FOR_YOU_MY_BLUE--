@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050713"><title>Una sorpresa para Azul 💙</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="musicToggle" class="music" aria-label="Activar o pausar música">♫ Música</button>
+<audio id="music" preload="none"></audio>
+<main>
+<section id="welcome" class="screen active">
+  <div class="eyebrow">UN PEQUEÑO UNIVERSO PARA TI</div><div class="orbit-mark">✦</div>
+  <h1>Hola, Azul.</h1><p class="lead">Antes de abrir este pequeño universo, hay cinco cositas que quiero que recuerdes.</p>
+  <div class="question-card"><div class="progress" id="entryProgress">PREGUNTA 1 DE 5</div><h2 id="entryQuestion"></h2><input id="entryAnswer" autocomplete="off" placeholder="Escribe tu respuesta…"><p id="entryFeedback" class="feedback" aria-live="polite"></p><button id="entrySubmit" class="gold-button">Comprobar respuesta</button></div>
+</section>
+<section id="menu" class="screen"><div class="eyebrow">ELIGE TU PRIMER RECUERDO</div><h1>Dos pequeños secretos</h1><p class="lead">Puedes abrir cualquiera de los dos primero.</p><div class="gift-grid">
+<button class="gift-card" data-box="1"><span class="gift-box"><i></i><b>?</b></span><strong>Primer regalo</strong><small id="box1Status">5 acertijos te esperan</small></button>
+<button class="gift-card" data-box="2"><span class="gift-box"><i></i><b>?</b></span><strong>Segundo regalo</strong><small id="box2Status">5 acertijos te esperan</small></button>
+</div><p id="menuHint" class="soft-note">Cada caja guarda una carta y un video.</p></section>
+<section id="quiz" class="screen"><button class="back-link" data-go="menu">← Volver a las cajas</button><div class="eyebrow" id="quizLabel">PRIMER REGALO</div><div class="quiz-card"><div class="progress" id="quizProgress"></div><h2 id="quizQuestion"></h2><div id="quizOptions" class="options"></div><p id="quizFeedback" class="feedback" aria-live="polite"></p></div></section>
+<section id="letter" class="screen letter-screen"><button class="back-link" data-go="menu">← Volver al menú</button><div class="letter-shell"><div class="eyebrow" id="letterKicker">UNA CARTA PARA TI</div><h1 id="letterTitle"></h1><article id="letterBody" class="letter-body"></article><button id="watchVideo" class="gold-button">Ver nuestro video ▶</button></div><div class="petals" aria-hidden="true"></div></section>
+<section id="videoScreen" class="screen"><div class="eyebrow" id="videoLabel">UN RECUERDO EN MOVIMIENTO</div><div class="video-wrap"><video id="memoryVideo" controls playsinline preload="metadata"></video></div><p class="soft-note">Cuando termine el video, podrás volver al menú.</p><button id="videoReturn" class="gold-button" hidden>Salir al inicio</button></section>
+<section id="finalLetter" class="screen final-screen"><div class="heart-rain" aria-hidden="true"></div><div class="final-paper"><div class="eyebrow">LO QUE QUERÍA DECIRTE</div><h1 id="finalTitle"></h1><article id="finalBody" class="letter-body"></article><div class="poem-divider">✦　♡　✦</div><h2 id="poemTitle"></h2><article id="poemBody" class="letter-body"></article><p class="signature">Con todo mi cariño. 💙</p></div></section>
+</main>
+<script src="content.js"></script><script src="script.js"></script>
+</body></html>
