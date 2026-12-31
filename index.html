@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d1d">
+  <meta name="description" content="Una pequeña sorpresa preparada para Azul.">
+  <title>Para Azul 💙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="musicToggle" class="music-toggle" type="button" aria-pressed="false">♫ Presionar música</button>
+  <audio id="music" preload="none" loop></audio>
+  <main id="app" aria-live="polite">
+    <section id="welcome" class="screen active">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="panel welcome-panel">
+        <p class="eyebrow">UNA PEQUEÑA SORPRESA PARA TI</p>
+        <h1>Antes de comenzar...</h1>
+        <p class="lead">Hay cinco cositas que tienes que recordar.</p>
+        <div class="progress"><span id="welcomeProgress"></span></div>
+        <p id="welcomeCount" class="muted">Pregunta 1 de 5</p>
+        <h2 id="questionText" class="question"></h2>
+        <form id="answerForm" class="answer-form">
+          <label class="sr-only" for="answerInput">Tu respuesta</label>
+          <input id="answerInput" autocomplete="off" placeholder="Escribe tu respuesta..." required>
+          <button class="primary" type="submit">Comprobar respuesta</button>
+        </form>
+        <p id="answerFeedback" class="feedback" role="status"></p>
+      </div>
+    </section>
+
+    <section id="menu" class="screen">
+      <div class="panel menu-panel">
+        <p class="eyebrow">DOS PEQUEÑAS AVENTURAS</p>
+        <h1>Elige un regalo</h1>
+        <p class="lead">Cada caja guarda cinco acertijos y una carta.</p>
+        <div class="gift-grid">
+          <button class="gift-card" data-box="1" type="button"><img class="gift-image" src="assets/images/regalo-misterio.png" alt="Regalo negro con moño dorado y signo de interrogación"><strong>Primera caja</strong><small id="box1Status">Cinco acertijos</small></button>
+          <button class="gift-card" data-box="2" type="button"><img class="gift-image" src="assets/images/regalo-misterio.png" alt="Regalo negro con moño dorado y signo de interrogación"><strong>Segunda caja</strong><small id="box2Status">Cinco acertijos</small></button>
+        </div>
+        <button id="finalEntry" class="secondary hidden" type="button">Abrir la última sorpresa ♡</button>
+      </div>
+    </section>
+
+    <section id="riddle" class="screen">
+      <div class="panel riddle-panel">
+        <p class="eyebrow" id="riddleBoxLabel">PRIMERA CAJA</p>
+        <div class="progress"><span id="riddleProgress"></span></div>
+        <p class="muted" id="riddleCount">Acertijo 1 de 5</p>
+        <h1 id="riddleQuestion" class="question"></h1>
+        <div id="riddleOptions" class="options"></div>
+        <p id="riddleFeedback" class="feedback" role="status"></p>
+        <button id="leaveRiddle" class="text-button" type="button">Volver al menú</button>
+      </div>
+    </section>
+
+    <section id="letter" class="screen letter-screen">
+      <article class="letter-paper">
+        <p class="eyebrow" id="letterEyebrow">UNA CARTA PARA TI</p>
+        <h1 id="letterTitle"></h1>
+        <div id="letterBody" class="letter-body"></div>
+        <div id="videoArea" class="video-area">
+          <button id="playVideo" class="primary" type="button">Reproducir video</button>
+          <video id="letterVideo" controls playsinline preload="metadata" class="hidden"></video>
+          <p id="videoMessage" class="muted"></p>
+        </div>
+        <button id="backToMenu" class="secondary hidden" type="button">Volver al menú</button>
+      </article>
+      <div class="petals" aria-hidden="true"></div>
+      <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+    </section>
+
+    <section id="final" class="screen final-screen">
+      <div id="heartRain" class="heart-rain" aria-hidden="true"></div>
+      <article class="final-paper">
+        <p class="eyebrow">PARA TI, AZUL</p>
+        <h1 id="finalTitle"></h1>
+        <div id="finalBody" class="letter-body"></div>
+        <h2 id="poemTitle"></h2>
+        <div id="poemBody" class="letter-body poem"></div>
+        <button id="finalBack" class="secondary" type="button">Volver al menú</button>
+      </article>
+    </section>
+  </main>
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
